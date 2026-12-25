@@ -1,3 +1,26 @@
+<div align="center">
+
+# Baba Yaga v3 — Neural Command HUD
+
+**Premium 3D Event-Driven Command HUD for OpenClaw Gateway**
+
+A frameless, transparent Electron desktop shell powered by React, Three.js, Tailwind CSS, Zustand, and Framer Motion. Connects to the local OpenClaw gateway over WebSocket (`ws://127.0.0.1:18789`) and visualizes real-time agent state.
+
+<br />
+
+[![Electron](https://img.shields.io/badge/Electron-31-47848F?logo=electron)](https://www.electronjs.org/)
+[![React](https://img.shields.io/badge/React-18-61DAFB?logo=react)](https://reactjs.org/)
+[![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite)](https://vitejs.dev/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind-3-06B6D4?logo=tailwindcss)](https://tailwindcss.com/)
+[![Three.js](https://img.shields.io/badge/Three.js-000000)](https://threejs.org/)
+[![Zustand](https://img.shields.io/badge/Zustand-5-000000)](https://zustand-demo.pmnd.rs/)
+[![Framer Motion](https://img.shields.io/badge/Framer%20Motion-11-0055FF)](https://www.framer.com/motion/)
+[![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+</div>
+
+---
+
 # Baba Yaga v3 — Alive Engine
 
 > Premium 3D Event-Driven Command HUD for the OpenClaw Gateway. A frameless,
@@ -106,6 +129,7 @@ line, replacing vanilla JS with a full React/Vite/Tailwind stack.
 ```
 
 Data flow:
+
 1. `preload.js` exposes `window.babaYagaAPI` via `contextBridge` — WebSocket methods to OpenClaw
 2. React components call `window.babaYagaAPI` methods to send/receive messages
 3. Zustand store (`useStore.js`) holds OpenClaw connection state + mic audio pipeline
@@ -172,6 +196,7 @@ npm install
 ```
 
 This installs:
+
 - `electron` ^31.3.0 (devDependency)
 - `react` ^18.3.1, `react-dom` ^18.3.1
 - `vite` ^5.4.10, `@vitejs/plugin-react` ^4.3.3
