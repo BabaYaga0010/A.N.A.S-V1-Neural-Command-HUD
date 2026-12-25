@@ -1,0 +1,33 @@
+{
+  "name": "baba_yaga_v3_alive_engine",
+  "version": "3.0.0",
+  "description": "Premium 3D Event-Driven Command HUD for OpenClaw Gateway",
+  "main": "main.js",
+  "type": "commonjs",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "electron ."
+  },
+  "author": "Anas - Custom Agent Command Interface",
+  "license": "MIT",
+  "dependencies": {
+    "framer-motion": "^11.11.11",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.169.0",
+    "zustand": "^5.0.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.3",
+    "autoprefixer": "^10.4.20",
+    "electron": "^31.3.0",
+    "postcss": "^8.4.47",
+    "tailwind-merge": "^2.5.4",
+    "tailwindcss": "^3.4.14",
+    "vite": "^5.4.10"
+  }
+}
